@@ -14,3 +14,12 @@ menuToggle.addEventListener('click',()=>{
 navigation.querySelectorAll('a').forEach(link=>link.addEventListener('click',closeNavigation));
 document.addEventListener('keydown',event=>{if(event.key==='Escape'&&menuToggle.getAttribute('aria-expanded')==='true'){closeNavigation();menuToggle.focus();}});
 document.querySelector('#year').textContent=new Date().getFullYear();
+
+// Let the brand signature appear once, as the visitor reaches its story.
+const formationArt=document.querySelector('.formation-art');
+if(formationArt&&'IntersectionObserver' in window){
+ const formationObserver=new IntersectionObserver(entries=>{
+  if(entries[0].isIntersecting){formationArt.classList.add('is-visible');formationObserver.disconnect();}
+ },{threshold:.25});
+ formationObserver.observe(formationArt);
+}
