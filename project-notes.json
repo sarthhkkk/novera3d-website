@@ -1,0 +1,19 @@
+{
+  "brand": "Novera",
+  "page_purpose": "Brand identity and introduction. User explicitly does not want a page for customers to describe what they want built.",
+  "content_scope": [
+    "Brand perspective",
+    "Illustrative product direction",
+    "3D printing as a medium",
+    "Vadodara origin and startup story",
+    "Instagram presence"
+  ],
+  "excluded": [
+    "Customiser",
+    "Enquiry forms",
+    "Checkout",
+    "Invented reviews or credibility claims"
+  ],
+  "contact": "https://www.instagram.com/shopnovera.in/",
+  "status": "First private review version"
+}

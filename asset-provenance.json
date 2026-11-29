@@ -1,0 +1,8 @@
+{
+  "generation_mode": "built-in imagegen",
+  "asset": "dist/assets/novera-studio-concept.webp",
+  "prompt": "Use case: product-mockup. Asset type: photographic hero image for Novera, an Indian personalised 3D printed accessories and gifts startup. Create a premium editorial studio still life, landscape 3:2. On a very light cool grey seamless background, a small matte black 3D-printed rounded rectangular personalised keychain with inset white text 'NOVERA', a slim cobalt blue accent at its left and a simple polished silver split ring; alongside it a sculptural white 3D printed name charm reading 'Noor', with a black outline backing and small silver ring. Arrange them with lots of negative space, thoughtful diagonal placement, one raised onto a low cool grey geometric plinth. Objects have subtle believable fine FDM layer lines and tactile plastic surfaces, not ceramic or metal bodies. Soft directional light, precise natural shadows, high-end independent design studio mood. Black, white, light cool grey, and a very small cobalt accent only. No packaging, no hands, no car badges, no government registrations, no promotional text, no watermarks, no website interface. Text on actual objects only, spelled exactly as requested. The products are illustrative concept designs.",
+  "disclosure": "Illustrative product concepts, labelled on the website. Not photographs of completed Novera prints.",
+  "logo_source": "User-approved Novera logo, existing brand-kit-v1 assets",
+  "font": "Lato; self-hosted, licence in dist/assets/FONT-LICENSE.txt"
+}
