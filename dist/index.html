@@ -7,7 +7,11 @@
   <meta name="description" content="Novera is a Vadodara-based studio for personalised accessories, gifts and custom 3D printed creations. Discover the brand, our design perspective and the story behind our personal objects.">
   <meta property="og:title" content="Novera — Ideas to objects">
   <meta property="og:description" content="Personalised accessories, thoughtful gifts and custom creations. Made personal in Vadodara, Gujarat.">
-  <meta property="og:image" content="https://shopnovera-studio.buddinglyric4.chatgpt.site/assets/novera-studio-concept.webp">
+  <meta property="og:url" content="https://novera3d.in/">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://novera3d.in/assets/novera-studio-concept.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://novera3d.in/">
   <title>Novera — Ideas to objects</title>
   <link rel="icon" href="assets/novera-symbol.png">
   <link rel="preload" as="font" href="assets/lato-regular.ttf" type="font/ttf" crossorigin>
@@ -15,81 +19,253 @@
   <script src="app.js" defer></script>
 </head>
 <body>
+<div class="scroll-progress" aria-hidden="true"></div>
 <a class="skip-link" href="#main">Skip to content</a>
 <div class="announcement">ideas → objects <span>A new perspective on the everyday.</span></div>
 <header class="header">
-  <a href="#" class="brand" aria-label="Novera home"><img src="assets/novera-black.png" width="1941" height="575" alt="Novera"></a>
+  <a href="#main" class="brand" aria-label="Novera home"><img src="assets/novera-black.png" width="1941" height="575" alt="Novera"></a>
   <button class="menu-toggle" aria-expanded="false" aria-controls="navigation" aria-label="Open navigation"><span></span><span></span></button>
-  <nav id="navigation" aria-label="Main navigation"><a href="#about">The Novera way</a><a href="#world">Our world</a><a href="#story">Our story</a><a class="button button-small" href="https://www.instagram.com/shopnovera.in/" target="_blank" rel="noopener noreferrer">Find us on Instagram</a></nav>
+  <nav id="navigation" aria-label="Main navigation">
+    <a href="#about">The Novera way</a>
+    <a href="#world">Our world</a>
+    <a href="#instagram">Instagram</a>
+    <a href="#story">Our story</a>
+    <a class="button button-small" href="https://www.instagram.com/novera3d.in/" target="_blank" rel="noopener noreferrer">Find us on Instagram</a>
+  </nav>
 </header>
 <main id="main">
   <section class="hero brand-hero" aria-labelledby="hero-title">
-    <div class="hero-copy"><p class="eyebrow"><span class="mini-star" aria-hidden="true">✳</span> Accessories. Gifts. Personal objects.</p>
-      <h1 id="hero-title">Little things.<br>A lot of<br><span>meaning.</span></h1>
-      <p class="hero-description">For the names, moments and stories you keep close. <br>Meet Novera. A personal take on everyday objects.</p>
-      <a class="button hero-explore" href="#about">Discover Novera</a>
-      <div class="hero-foot"><span>ideas → objects</span><span>Vadodara, Gujarat</span></div>
+    <div class="hero-copy">
+      <p class="eyebrow hero-anim" style="--step:0"><span class="mini-star" aria-hidden="true">✳</span> Accessories. Gifts. Personal objects.</p>
+      <h1 id="hero-title" class="hero-anim" style="--step:1">Little things.<br>A lot of<br><span>meaning.</span></h1>
+      <p class="hero-description hero-anim" style="--step:2">For the names, moments and stories you keep close. <br>Meet Novera. A personal take on everyday objects.</p>
+      <div class="hero-actions hero-anim" style="--step:3">
+        <a class="button hero-explore" href="#about">Discover Novera</a>
+        <a class="text-link hero-ig-link" href="#instagram">See @novera3d.in</a>
+      </div>
+      <div class="hero-foot hero-anim" style="--step:4"><span>ideas → objects</span><span>Vadodara, Gujarat</span></div>
     </div>
-    <figure class="brand-visual"><img src="assets/novera-studio-concept.webp" alt="Novera design concepts: a black keychain and a sculptural white Noor name charm" width="1536" height="1024" fetchpriority="high"><div class="brand-seal" aria-hidden="true"><img src="assets/novera-symbol.png" alt="" width="645" height="575"><span>IDEAS INTO OBJECTS</span></div><figcaption><span>A LITTLE MORE PERSONAL.</span><span>Product design concepts</span></figcaption></figure>
+    <figure class="brand-visual hero-anim" style="--step:2">
+      <img src="assets/novera-studio-concept.webp" alt="Novera design concepts: a black keychain and a sculptural white Noor name charm" width="1536" height="1024" fetchpriority="high">
+      <div class="brand-seal" aria-hidden="true">
+        <img src="assets/novera-symbol.png" alt="" width="645" height="575">
+        <span>IDEAS INTO OBJECTS</span>
+      </div>
+      <figcaption><span>A LITTLE MORE PERSONAL.</span><span>Product design concepts</span></figcaption>
+    </figure>
   </section>
-  <div class="studio-strip" aria-label="The Novera perspective"><span>Made for your everyday</span><span aria-hidden="true">✳</span><span>Given with meaning</span><span aria-hidden="true">✳</span><span>Ideas made tangible</span><span aria-hidden="true">✳</span><span>This is Novera</span></div>
-  <section id="about" class="brand-manifesto section" aria-labelledby="manifesto-title"><p class="eyebrow">The Novera way</p><h2 id="manifesto-title">The things we carry.<br>The gifts we give.<br><em>They say a little about us.</em></h2><div class="manifesto-bottom"><img src="assets/novera-symbol.png" width="645" height="575" alt=""><p>We believe everyday objects can hold a little more meaning. Novera explores that connection through personalised accessories, thoughtful gifts and the possibilities of 3D printing.</p></div></section>
-  <section id="world" class="section pieces" aria-labelledby="pieces-title"><div class="section-heading"><div><p class="eyebrow">A glimpse into our world</p><h2 id="pieces-title">Personal by <em>nature.</em></h2></div><p>Small objects. Individual stories.<br>An everyday expression of you.</p></div>
-    <div class="piece-grid"><article class="piece-card" data-category="plate">
+
+  <div class="studio-strip" aria-label="The Novera perspective">
+    <div class="marquee-track">
+      <span>Made for your everyday</span><span class="star-sep" aria-hidden="true">✳</span>
+      <span>Given with meaning</span><span class="star-sep" aria-hidden="true">✳</span>
+      <span>Ideas made tangible</span><span class="star-sep" aria-hidden="true">✳</span>
+      <span>Designed in Vadodara</span><span class="star-sep" aria-hidden="true">✳</span>
+      <span>This is Novera</span><span class="star-sep" aria-hidden="true">✳</span>
+    </div>
+    <div class="marquee-track" aria-hidden="true">
+      <span>Made for your everyday</span><span class="star-sep">✳</span>
+      <span>Given with meaning</span><span class="star-sep">✳</span>
+      <span>Ideas made tangible</span><span class="star-sep">✳</span>
+      <span>Designed in Vadodara</span><span class="star-sep">✳</span>
+      <span>This is Novera</span><span class="star-sep">✳</span>
+    </div>
+  </div>
+
+  <section id="about" class="brand-manifesto section" aria-labelledby="manifesto-title">
+    <p class="eyebrow" data-reveal>The Novera way</p>
+    <h2 id="manifesto-title" data-reveal style="--delay:80ms">The things we carry.<br>The gifts we give.<br><em>They say a little about us.</em></h2>
+    <div class="manifesto-bottom" data-reveal style="--delay:160ms">
+      <img src="assets/novera-symbol.png" width="645" height="575" alt="">
+      <p>We believe everyday objects can hold a little more meaning. Novera explores that connection through personalised accessories, thoughtful gifts and the possibilities of 3D printing.</p>
+    </div>
+  </section>
+
+  <section id="world" class="section pieces" aria-labelledby="pieces-title">
+    <div class="section-heading" data-reveal>
+      <div><p class="eyebrow">A glimpse into our world</p><h2 id="pieces-title">Personal by <em>nature.</em></h2></div>
+      <p>Small objects. Individual stories.<br>An everyday expression of you.</p>
+    </div>
+    <div class="piece-grid">
+      <article class="piece-card" data-category="plate" data-reveal style="--delay:0ms">
         <div class="piece-art plate-art" aria-label="Illustrative personalised number plate keychain">
           <svg viewBox="0 0 560 390" role="img" aria-label="Black and white personalised keychain with a blue accent"><defs><filter id="card-shadow" x="-30%" y="-70%" width="180%" height="280%"><feDropShadow dx="0" dy="19" stdDeviation="12" flood-opacity=".16"/></filter></defs><g transform="rotate(-14 280 195)" filter="url(#card-shadow)"><ellipse cx="103" cy="164" rx="45" ry="46" fill="none" stroke="#b9bdc5" stroke-width="9"/><ellipse cx="103" cy="164" rx="45" ry="46" fill="none" stroke="#f8f9fa" stroke-width="3"/><rect x="141" y="139" width="318" height="119" rx="15" fill="#17181a"/><rect x="141" y="131" width="318" height="119" rx="15" fill="#25262a"/><rect x="154" y="144" width="292" height="70" rx="6" fill="#f9f9f6"/><rect x="154" y="144" width="30" height="70" rx="3" fill="#2647ed"/><text x="169" y="193" text-anchor="middle" font-size="16" fill="white" font-weight="bold">IN</text><text x="313" y="190" text-anchor="middle" font-size="31" fill="#17181a" font-weight="bold" font-family="Arial,sans-serif">YOUR PLATE</text><text x="301" y="235" text-anchor="middle" font-size="13" fill="white" letter-spacing="3" font-family="Arial,sans-serif">YOUR STORY</text></g></svg>
           <span class="concept-label">Design concept</span>
         </div>
-        <div class="piece-info"><span class="piece-type">For the road ahead</span><h3>Personalised plate keychains</h3><p>Your number. Your name. Your everyday companion.</p></div>
+        <div class="piece-info">
+          <span class="piece-type">For the road ahead</span>
+          <h3>Personalised plate keychains</h3>
+          <p>Your number. Your name. Your everyday companion.</p>
+        </div>
       </article>
-      <article class="piece-card" data-category="name">
-        <div class="piece-art name-art"><img src="assets/novera-studio-concept.webp" alt="Illustrative white Noor name charm with a black backing" width="1536" height="1024" loading="lazy"><span class="concept-label">Design concept</span></div>
-        <div class="piece-info"><span class="piece-type">A name worth keeping close</span><h3>Name charms & little gifts</h3><p>A small, personal piece for someone who matters.</p></div>
+      <article class="piece-card" data-category="name" data-reveal style="--delay:110ms">
+        <div class="piece-art name-art">
+          <img src="assets/novera-studio-concept.webp" alt="Illustrative white Noor name charm with a black backing" width="1536" height="1024" loading="lazy">
+          <span class="concept-label">Design concept</span>
+        </div>
+        <div class="piece-info">
+          <span class="piece-type">A name worth keeping close</span>
+          <h3>Name charms &amp; little gifts</h3>
+          <p>A small, personal piece for someone who matters.</p>
+        </div>
       </article>
-      <article class="idea-card brand-card"><img src="assets/novera-symbol.png" alt="" width="645" height="575"><div><span class="eyebrow">The idea behind every object</span><h3>Something<br>worth keeping.</h3><p>A little personality. A personal connection.<br>That’s where Novera begins.</p><span class="brand-card-signature">ideas → objects</span></div></article></div><p class="collection-note">A look at our design direction. Product visuals shown are illustrative concepts; follow our journey to see what comes next.</p>
+      <article class="idea-card brand-card" data-reveal style="--delay:220ms">
+        <img src="assets/novera-symbol.png" alt="" width="645" height="575">
+        <div>
+          <span class="eyebrow">The idea behind every object</span>
+          <h3>Something<br>worth keeping.</h3>
+          <p>A little personality. A personal connection.<br>That’s where Novera begins.</p>
+          <span class="brand-card-signature">ideas → objects</span>
+        </div>
+      </article>
+    </div>
+    <p class="collection-note" data-reveal>A look at our design direction. Product visuals shown are illustrative concepts; follow <a href="https://www.instagram.com/novera3d.in/" target="_blank" rel="noopener noreferrer">@novera3d.in</a> to see what comes off the printer next.</p>
   </section>
-  <section id="making" class="material-story" aria-labelledby="material-title"><figure class="formation-art"><svg class="formation-svg" viewBox="0 0 640 550" role="img" aria-labelledby="formation-title formation-desc" xmlns="http://www.w3.org/2000/svg">
-<title id="formation-title">An idea becomes Novera</title><desc id="formation-desc">Fine blue outlines of Novera’s bird hover above a solid sculptural bird, showing a sketch becoming a tangible object, layer by layer.</desc>
-<defs><path id="novera-form" d="M21,3L33,3L39,6L49,14L53,15L71,28L86,36L88,39L108,50L139,72L143,73L175,95L179,96L184,101L194,106L225,128L229,129L237,136L239,136L240,138L275,160L277,163L294,173L296,176L313,186L325,196L336,202L345,210L356,216L359,220L368,225L382,238L384,238L390,245L392,245L419,272L426,283L434,291L444,308L449,302L451,296L453,295L468,267L470,266L476,255L479,253L479,251L484,247L484,245L500,231L526,219L541,216L559,216L576,219L585,222L608,235L638,243L642,246L642,252L614,256L601,260L587,268L577,277L577,279L570,286L564,299L562,300L519,386L516,395L514,396L507,412L505,413L496,430L475,454L473,454L469,459L467,459L456,469L440,477L439,479L415,489L390,496L203,530L199,532L193,532L143,543L127,548L72,559L64,562L26,569L18,572L7,572L3,568L5,560L11,555L11,553L17,548L17,546L53,507L58,499L66,492L66,490L73,484L73,482L79,477L79,475L86,469L86,467L94,460L94,458L121,429L132,425L141,424L229,402L229,400L208,379L206,379L200,373L200,371L195,366L193,366L155,326L155,324L151,321L151,319L147,316L147,314L143,311L139,303L134,298L123,277L118,271L111,255L109,254L75,180L66,154L60,142L59,136L53,124L41,87L39,85L36,72L17,18L16,11Z M440,313L414,326L392,334L386,338L383,338L362,348L342,355L338,358L313,367L309,370L286,378L263,389L240,397L234,401L230,401L221,424L218,428L218,431L211,443L205,460L198,472L198,475L193,483L193,486L189,492L189,495L174,527L176,527L183,520L195,513L198,509L206,505L208,502L213,500L219,494L224,492L226,489L234,485L251,471L259,467L270,457L278,453L281,449L293,442L299,436L304,434L314,425L322,421L329,414L344,405L346,402L351,400L353,397L362,392L376,380L381,378L384,374L389,372L397,364L399,364L423,341L423,339L439,319L440,315L442,314Z"/>
-<linearGradient id="form-surface" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#354f86"/><stop offset=".22" stop-color="#1f2b41"/><stop offset=".65" stop-color="#141922"/><stop offset="1" stop-color="#090d15"/></linearGradient>
-<linearGradient id="form-edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#315cfa"/><stop offset="1" stop-color="#1632af"/></linearGradient>
-<radialGradient id="form-glow"><stop stop-color="#cad7ff" stop-opacity=".55"/><stop offset="1" stop-color="#cad7ff" stop-opacity="0"/></radialGradient>
-<pattern id="form-grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#d5dceb" stroke-width=".6"/></pattern>
-<filter id="form-shadow" x="-60%" y="-100%" width="220%" height="300%"><feGaussianBlur stdDeviation="16"/></filter>
-</defs>
-<circle cx="316" cy="286" r="242" fill="url(#form-glow)"/>
-<g class="formation-ground" transform="translate(90 359) skewX(-28) scale(1 .35)"><rect width="470" height="285" fill="url(#form-grid)" opacity=".6"/></g>
-<ellipse cx="324" cy="422" rx="164" ry="24" fill="#172c66" opacity=".16" filter="url(#form-shadow)"/>
-<g transform="translate(109 190) scale(.68 .42) skewX(-10)">
-<g class="formation-solid">
-<use href="#novera-form" transform="translate(0 30)" fill="#111725" stroke="#131a28" stroke-width=".65"/>
-<use href="#novera-form" transform="translate(0 28)" fill="url(#form-edge)" stroke="#4265d9" stroke-width=".65"/>
-<use href="#novera-form" transform="translate(0 26)" fill="#111725" stroke="#131a28" stroke-width=".65"/>
-<use href="#novera-form" transform="translate(0 24)" fill="url(#form-edge)" stroke="#4265d9" stroke-width=".65"/>
-<use href="#novera-form" transform="translate(0 22)" fill="#111725" stroke="#131a28" stroke-width=".65"/>
-<use href="#novera-form" transform="translate(0 20)" fill="url(#form-edge)" stroke="#4265d9" stroke-width=".65"/>
-<use href="#novera-form" transform="translate(0 18)" fill="#111725" stroke="#131a28" stroke-width=".65"/>
-<use href="#novera-form" transform="translate(0 16)" fill="#111725" stroke="#4265d9" stroke-width=".65"/>
-<use href="#novera-form" transform="translate(0 14)" fill="#111725" stroke="#131a28" stroke-width=".65"/>
-<use href="#novera-form" transform="translate(0 12)" fill="#111725" stroke="#4265d9" stroke-width=".65"/>
-<use href="#novera-form" transform="translate(0 10)" fill="#111725" stroke="#131a28" stroke-width=".65"/>
-<use href="#novera-form" transform="translate(0 8)" fill="#111725" stroke="#4265d9" stroke-width=".65"/>
-<use href="#novera-form" transform="translate(0 6)" fill="#111725" stroke="#131a28" stroke-width=".65"/>
-<use href="#novera-form" transform="translate(0 4)" fill="#111725" stroke="#4265d9" stroke-width=".65"/>
-<use href="#novera-form" transform="translate(0 2)" fill="#111725" stroke="#131a28" stroke-width=".65"/>
-<use href="#novera-form" fill="url(#form-surface)" stroke="#6b80ab" stroke-width="1.2" stroke-linejoin="round"/>
-<path d="M34 77 395 347M189 533 418 438" fill="none" stroke="#7d95c3" stroke-opacity=".35" stroke-width="1.2"/>
-</g>
-<g class="formation-wire wire-near" transform="translate(0 -84)"><use href="#novera-form" fill="#eaf0ff" fill-opacity=".28" stroke="#335cf2" stroke-width="1.8" stroke-linejoin="round"/></g>
-<g class="formation-wire wire-mid" transform="translate(0 -173)"><use href="#novera-form" fill="none" stroke="#335cf2" stroke-width="1.4" stroke-opacity=".55" stroke-linejoin="round"/></g>
-<g class="formation-wire wire-far" transform="translate(0 -260)"><use href="#novera-form" fill="none" stroke="#335cf2" stroke-width="1.1" stroke-opacity=".27" stroke-linejoin="round"/></g>
-</g>
-<g class="formation-annotation" fill="none" stroke="#9eacc9" stroke-width=".8"><path d="M138 109H78V80"/><circle cx="138" cy="109" r="2" fill="#244af2" stroke="none"/><path d="M477 348h70v31"/><circle cx="477" cy="348" r="2" fill="#244af2" stroke="none"/></g>
-<g class="formation-labels" fill="#6b7893" font-family="Lato,Arial,sans-serif" font-size="14" letter-spacing="2"><text x="78" y="66">THE IDEA</text><text x="468" y="401">THE OBJECT</text></g>
-</svg><figcaption>IMAGINED. LAYERED. NOVERA.</figcaption></figure><div class="material-copy"><p class="eyebrow">Our medium. A world of possibilities.</p><h2 id="material-title">Made in layers.<br><em>Meant to matter.</em></h2><p>3D printing turns a digital idea into something you can hold. It’s the medium behind Novera: a way to explore form, colour and personal details, one layer at a time.</p><p class="material-note">A characteristic layered texture. An unmistakably personal touch.</p></div></section>
-  <section class="story" id="story" aria-labelledby="story-title"><div class="story-mark"><img src="assets/novera-symbol.png" alt="Novera's bird symbol" width="645" height="575" loading="lazy"><span>Vadodara, Gujarat · India</span></div><div class="story-copy"><p class="eyebrow">A new studio. A personal beginning.</p><h2 id="story-title">From Vadodara.<br><em>With imagination.</em></h2><p>Novera is an independent startup in Vadodara, Gujarat, bringing a personal perspective to accessories and gifts through 3D printing.</p><p>We’re at the beginning of our story. Exploring, making and building a brand around a simple thought: the little things deserve meaning, too.</p><a class="text-link light-link" href="https://www.instagram.com/shopnovera.in/" target="_blank" rel="noopener noreferrer">Follow the Novera journey</a></div></section>
-  <section class="brand-values section" aria-label="What Novera stands for"><article><span class="value-mark" aria-hidden="true">✳</span><h3>Personal at heart.</h3><p>A name, a moment, a connection. The meaning behind an object matters to us.</p></article><article><span class="value-mark layers-mark" aria-hidden="true">≋</span><h3>Curious by design.</h3><p>Exploring the possibilities of 3D printing, from the first idea to a tangible form.</p></article><article><img class="value-bird" src="assets/novera-symbol.png" alt="" width="645" height="575"><h3>A story in the making.</h3><p>An independent brand, growing from Vadodara. Come along for what’s next.</p></article></section>
-  <section class="closing"><div><p class="eyebrow">The story is just beginning.</p><h2>Meet your<br><em>next little favourite.</em></h2></div><div class="closing-contact"><a class="button button-white" href="https://www.instagram.com/shopnovera.in/" target="_blank" rel="noopener noreferrer">Step into our world</a><span>@shopnovera.in on Instagram</span></div></section>
+
+  <section id="making" class="material-story" aria-labelledby="material-title">
+    <figure class="formation-art">
+      <svg class="formation-svg" viewBox="0 0 640 550" role="img" aria-labelledby="formation-title formation-desc" xmlns="http://www.w3.org/2000/svg">
+        <title id="formation-title">An idea becomes Novera</title>
+        <desc id="formation-desc">Fine blue outlines of Novera’s bird hover above a solid sculptural bird, showing a sketch becoming a tangible object, layer by layer.</desc>
+        <defs>
+          <path id="novera-form" d="M21,3L33,3L39,6L49,14L53,15L71,28L86,36L88,39L108,50L139,72L143,73L175,95L179,96L184,101L194,106L225,128L229,129L237,136L239,136L240,138L275,160L277,163L294,173L296,176L313,186L325,196L336,202L345,210L356,216L359,220L368,225L382,238L384,238L390,245L392,245L419,272L426,283L434,291L444,308L449,302L451,296L453,295L468,267L470,266L476,255L479,253L479,251L484,247L484,245L500,231L526,219L541,216L559,216L576,219L585,222L608,235L638,243L642,246L642,252L614,256L601,260L587,268L577,277L577,279L570,286L564,299L562,300L519,386L516,395L514,396L507,412L505,413L496,430L475,454L473,454L469,459L467,459L456,469L440,477L439,479L415,489L390,496L203,530L199,532L193,532L143,543L127,548L72,559L64,562L26,569L18,572L7,572L3,568L5,560L11,555L11,553L17,548L17,546L53,507L58,499L66,492L66,490L73,484L73,482L79,477L79,475L86,469L86,467L94,460L94,458L121,429L132,425L141,424L229,402L229,400L208,379L206,379L200,373L200,371L195,366L193,366L155,326L155,324L151,321L151,319L147,316L147,314L143,311L139,303L134,298L123,277L118,271L111,255L109,254L75,180L66,154L60,142L59,136L53,124L41,87L39,85L36,72L17,18L16,11Z M440,313L414,326L392,334L386,338L383,338L362,348L342,355L338,358L313,367L309,370L286,378L263,389L240,397L234,401L230,401L221,424L218,428L218,431L211,443L205,460L198,472L198,475L193,483L193,486L189,492L189,495L174,527L176,527L183,520L195,513L198,509L206,505L208,502L213,500L219,494L224,492L226,489L234,485L251,471L259,467L270,457L278,453L281,449L293,442L299,436L304,434L314,425L322,421L329,414L344,405L346,402L351,400L353,397L362,392L376,380L381,378L384,374L389,372L397,364L399,364L423,341L423,339L439,319L440,315L442,314Z"/>
+          <linearGradient id="form-surface" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#354f86"/><stop offset=".22" stop-color="#1f2b41"/><stop offset=".65" stop-color="#141922"/><stop offset="1" stop-color="#090d15"/></linearGradient>
+          <linearGradient id="form-edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#315cfa"/><stop offset="1" stop-color="#1632af"/></linearGradient>
+          <radialGradient id="form-glow"><stop stop-color="#cad7ff" stop-opacity=".55"/><stop offset="1" stop-color="#cad7ff" stop-opacity="0"/></radialGradient>
+          <pattern id="form-grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#d5dceb" stroke-width=".6"/></pattern>
+          <filter id="form-shadow" x="-60%" y="-100%" width="220%" height="300%"><feGaussianBlur stdDeviation="16"/></filter>
+        </defs>
+        <circle cx="316" cy="286" r="242" fill="url(#form-glow)"/>
+        <g class="formation-ground" transform="translate(90 359) skewX(-28) scale(1 .35)"><rect width="470" height="285" fill="url(#form-grid)" opacity=".6"/></g>
+        <ellipse cx="324" cy="422" rx="164" ry="24" fill="#172c66" opacity=".16" filter="url(#form-shadow)"/>
+        <g transform="translate(109 190) scale(.68 .42) skewX(-10)">
+          <g class="formation-solid">
+            <use href="#novera-form" transform="translate(0 30)" fill="#111725" stroke="#131a28" stroke-width=".65"/>
+            <use href="#novera-form" transform="translate(0 28)" fill="url(#form-edge)" stroke="#4265d9" stroke-width=".65"/>
+            <use href="#novera-form" transform="translate(0 26)" fill="#111725" stroke="#131a28" stroke-width=".65"/>
+            <use href="#novera-form" transform="translate(0 24)" fill="url(#form-edge)" stroke="#4265d9" stroke-width=".65"/>
+            <use href="#novera-form" transform="translate(0 22)" fill="#111725" stroke="#131a28" stroke-width=".65"/>
+            <use href="#novera-form" transform="translate(0 20)" fill="url(#form-edge)" stroke="#4265d9" stroke-width=".65"/>
+            <use href="#novera-form" transform="translate(0 18)" fill="#111725" stroke="#131a28" stroke-width=".65"/>
+            <use href="#novera-form" transform="translate(0 16)" fill="#111725" stroke="#4265d9" stroke-width=".65"/>
+            <use href="#novera-form" transform="translate(0 14)" fill="#111725" stroke="#131a28" stroke-width=".65"/>
+            <use href="#novera-form" transform="translate(0 12)" fill="#111725" stroke="#4265d9" stroke-width=".65"/>
+            <use href="#novera-form" transform="translate(0 10)" fill="#111725" stroke="#131a28" stroke-width=".65"/>
+            <use href="#novera-form" transform="translate(0 8)" fill="#111725" stroke="#4265d9" stroke-width=".65"/>
+            <use href="#novera-form" transform="translate(0 6)" fill="#111725" stroke="#131a28" stroke-width=".65"/>
+            <use href="#novera-form" transform="translate(0 4)" fill="#111725" stroke="#4265d9" stroke-width=".65"/>
+            <use href="#novera-form" transform="translate(0 2)" fill="#111725" stroke="#131a28" stroke-width=".65"/>
+            <use href="#novera-form" fill="url(#form-surface)" stroke="#6b80ab" stroke-width="1.2" stroke-linejoin="round"/>
+            <path d="M34 77 395 347M189 533 418 438" fill="none" stroke="#7d95c3" stroke-opacity=".35" stroke-width="1.2"/>
+          </g>
+          <g class="formation-wire wire-near" transform="translate(0 -84)"><use href="#novera-form" fill="#eaf0ff" fill-opacity=".28" stroke="#335cf2" stroke-width="1.8" stroke-linejoin="round"/></g>
+          <g class="formation-wire wire-mid" transform="translate(0 -173)"><use href="#novera-form" fill="none" stroke="#335cf2" stroke-width="1.4" stroke-opacity=".55" stroke-linejoin="round"/></g>
+          <g class="formation-wire wire-far" transform="translate(0 -260)"><use href="#novera-form" fill="none" stroke="#335cf2" stroke-width="1.1" stroke-opacity=".27" stroke-linejoin="round"/></g>
+        </g>
+        <g class="formation-annotation" fill="none" stroke="#9eacc9" stroke-width=".8"><path d="M138 109H78V80"/><circle cx="138" cy="109" r="2" fill="#244af2" stroke="none"/><path d="M477 348h70v31"/><circle cx="477" cy="348" r="2" fill="#244af2" stroke="none"/></g>
+        <g class="formation-labels" fill="#6b7893" font-family="Lato,Arial,sans-serif" font-size="14" letter-spacing="2"><text x="78" y="66">THE IDEA</text><text x="468" y="401">THE OBJECT</text></g>
+      </svg>
+      <figcaption>IMAGINED. LAYERED. NOVERA.</figcaption>
+    </figure>
+    <div class="material-copy" data-reveal style="--delay:120ms">
+      <p class="eyebrow">Our medium. A world of possibilities.</p>
+      <h2 id="material-title">Made in layers.<br><em>Meant to matter.</em></h2>
+      <p>3D printing turns a digital idea into something you can hold. It’s the medium behind Novera: a way to explore form, colour and personal details, one layer at a time.</p>
+      <p class="material-note">A characteristic layered texture. An unmistakably personal touch.</p>
+    </div>
+  </section>
+
+  <section id="instagram" class="section ig-section" aria-labelledby="ig-title">
+    <div class="ig-header" data-reveal>
+      <div>
+        <p class="eyebrow"><span class="live-dot" aria-hidden="true"></span> Live from the studio</p>
+        <h2 id="ig-title">On <em>Instagram.</em></h2>
+      </div>
+      <div class="ig-profile-bar">
+        <div class="ig-avatar" aria-hidden="true">
+          <img src="assets/novera-symbol.png" alt="" width="645" height="575" loading="lazy">
+        </div>
+        <div class="ig-profile-meta">
+          <strong>@novera3d.in</strong>
+          <span>3D printed accessories &amp; gifts · Vadodara</span>
+        </div>
+        <a class="button button-small" href="https://www.instagram.com/novera3d.in/" target="_blank" rel="noopener noreferrer">Follow</a>
+      </div>
+    </div>
+
+    <!--
+      REAL INSTAGRAM POSTS (no fake/AI placeholders):
+      Option 1 (Automatic live feed): set IG_FEED_URL in app.js using a free Behold.so JSON feed (https://behold.so/) connected to @novera3d.in, OR your own Instagram Graph API endpoint.
+      Option 2 (Official Instagram embeds): add real post/reel URLs to IG_POST_URLS in app.js (e.g. "https://www.instagram.com/reel/XXXX/").
+    -->
+    <div id="instagram-feed" class="ig-grid" data-instagram-handle="novera3d.in">
+      <div class="ig-empty" data-reveal>
+        <div class="ig-empty-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".9" fill="currentColor" stroke="none"/></svg>
+        </div>
+        <h3>Your live <strong>@novera3d.in</strong> posts appear here.</h3>
+        <p>This feed is built for real posts and Reels straight from your Instagram account — no placeholder or AI photos.</p>
+        <a class="button" href="https://www.instagram.com/novera3d.in/" target="_blank" rel="noopener noreferrer">Open @novera3d.in on Instagram ↗</a>
+      </div>
+    </div>
+
+    <div class="ig-foot" data-reveal>
+      <p id="ig-caption-note">Connect <code>IG_FEED_URL</code> (automatic sync) or paste post links into <code>IG_POST_URLS</code> inside <code>app.js</code>.</p>
+      <a class="text-link" href="https://www.instagram.com/novera3d.in/" target="_blank" rel="noopener noreferrer">Open @novera3d.in on Instagram ↗</a>
+    </div>
+  </section>
+
+  <section class="story" id="story" aria-labelledby="story-title">
+    <div class="story-mark" data-reveal>
+      <img src="assets/novera-symbol.png" alt="Novera's bird symbol" width="645" height="575" loading="lazy">
+      <span>Vadodara, Gujarat · India</span>
+    </div>
+    <div class="story-copy" data-reveal style="--delay:120ms">
+      <p class="eyebrow">A new studio. A personal beginning.</p>
+      <h2 id="story-title">From Vadodara.<br><em>With imagination.</em></h2>
+      <p>Novera is an independent startup in Vadodara, Gujarat, bringing a personal perspective to accessories and gifts through 3D printing.</p>
+      <p>We’re at the beginning of our story. Exploring, making and building a brand around a simple thought: the little things deserve meaning, too.</p>
+      <a class="text-link light-link" href="https://www.instagram.com/novera3d.in/" target="_blank" rel="noopener noreferrer">Follow the Novera journey</a>
+    </div>
+  </section>
+
+  <section class="brand-values section" aria-label="What Novera stands for">
+    <article data-reveal style="--delay:0ms"><span class="value-mark" aria-hidden="true">✳</span><h3>Personal at heart.</h3><p>A name, a moment, a connection. The meaning behind an object matters to us.</p></article>
+    <article data-reveal style="--delay:100ms"><span class="value-mark layers-mark" aria-hidden="true">≋</span><h3>Curious by design.</h3><p>Exploring the possibilities of 3D printing, from the first idea to a tangible form.</p></article>
+    <article data-reveal style="--delay:200ms"><img class="value-bird" src="assets/novera-symbol.png" alt="" width="645" height="575"><h3>A story in the making.</h3><p>An independent brand, growing from Vadodara. Come along for what’s next.</p></article>
+  </section>
+
+  <section class="closing" data-reveal>
+    <div><p class="eyebrow">The story is just beginning.</p><h2>Meet your<br><em>next little favourite.</em></h2></div>
+    <div class="closing-contact">
+      <a class="button button-white" href="https://www.instagram.com/novera3d.in/" target="_blank" rel="noopener noreferrer">Step into our world</a>
+      <span>@novera3d.in on Instagram</span>
+    </div>
+  </section>
 </main>
-<footer class="footer"><div class="footer-top"><a class="brand" href="#" aria-label="Novera home"><img src="assets/novera-black.png" width="1941" height="575" alt="Novera" loading="lazy"></a><p>ideas → objects</p><a href="https://www.instagram.com/shopnovera.in/" target="_blank" rel="noopener noreferrer">Instagram · @shopnovera.in</a></div><div class="footer-word" aria-hidden="true">novera<span>✳</span></div><div class="footer-bottom"><span>Vadodara, Gujarat, India</span><span>© <span id="year">2026</span> Novera</span><a href="#about">The Novera way</a></div></footer>
+<footer class="footer brand-directory" id="know-novera" aria-label="Know Novera">
+  <div class="footer-directory">
+    <div class="footer-identity">
+      <a class="brand" href="#main" aria-label="Novera home"><img src="assets/novera-white.png" width="1941" height="575" alt="Novera" loading="lazy"></a>
+      <p class="footer-description">Personalised accessories &amp; gifts.<br>A little meaning in the everyday.</p>
+      <dl class="footer-facts"><div><dt>Based in</dt><dd>Vadodara, Gujarat, India</dd></div><div><dt>Our medium</dt><dd>3D printing</dd></div></dl>
+      <a class="footer-instagram" href="https://www.instagram.com/novera3d.in/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".7" fill="currentColor" stroke="none"/></svg><span>@novera3d.in<span>Explore Novera on Instagram</span></span></a>
+    </div>
+    <section class="footer-answers" aria-labelledby="footer-answers-title">
+      <p class="eyebrow">Know Novera</p><h2 id="footer-answers-title">Good to know.</h2>
+      <details><summary>What does Novera make?</summary><p>Personalised accessories, name charms, plate keychains and thoughtful gifts. Explore our <a href="#world">product direction</a> to get to know our world.</p></details>
+      <details><summary>Can a piece be personalised?</summary><p>Names, numbers and personal details are part of our design direction. The possibilities depend on the piece. Ask us on <a href="https://www.instagram.com/novera3d.in/" target="_blank" rel="noopener noreferrer">Instagram</a> about a design you like.</p></details>
+      <details><summary>Where can I see the latest pieces?</summary><p>Follow <a href="https://www.instagram.com/novera3d.in/" target="_blank" rel="noopener noreferrer">@novera3d.in</a> for new creations and studio updates. You can also ask us there about current designs and availability.</p></details>
+    </section>
+    <nav class="footer-explore" aria-label="Explore Novera">
+      <h2>Take a look</h2>
+      <a href="#about">The Novera way</a>
+      <a href="#world">Our pieces</a>
+      <a href="#making">Ideas into objects</a>
+      <a href="#instagram">On Instagram</a>
+      <a href="#story">Our story</a>
+    </nav>
+  </div>
+  <div class="footer-base"><span>© <span id="year">2026</span> Novera · novera3d.in</span><span>ideas → objects</span><a href="#main">Back to top</a></div>
+</footer>
 </body></html>
